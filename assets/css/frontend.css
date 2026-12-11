@@ -1,0 +1,8 @@
+/* H6 Extra Email Recipients - My Account. Uses the theme's own form styles; only spacing here. */
+.h6eer-order-card{margin-top:2em}
+.h6eer-help{margin-bottom:1em}
+.h6eer-address-list{margin:0 0 1em;padding-left:1.25em}
+.h6eer-input-row{display:flex;align-items:center;gap:.75em}
+.h6eer-input-row input{flex:1 1 auto;min-width:0}
+.h6eer-remove{white-space:nowrap}
+.h6eer-account{margin-top:1.5em}

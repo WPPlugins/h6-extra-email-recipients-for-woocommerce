@@ -1,0 +1,179 @@
+/* H6 Extra Email Recipients - settings screen. Shares its look with H6 Smart Checkout Fields and H6 Private Store (copied, not linked). */
+.h6eer-wrap{max-width:1180px}
+.h6eer-wrap h1{margin-bottom:16px}
+
+/* Summary --------------------------------------------------------------- */
+.h6eer-status-card{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:18px;align-items:center;background:#fff;border:1px solid #dcdcde;border-radius:12px;box-shadow:0 1px 2px rgba(0,0,0,.04);padding:22px 24px;margin:0 0 4px}
+.h6eer-status-card.is-enabled{border-color:#b8e6bf;background:#f6fff7}
+.h6eer-status-card.is-disabled{background:#fcfcfc}
+.h6eer-status-icon{display:flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;background:#f0f0f1;color:#50575e;font-size:22px}
+.is-enabled .h6eer-status-icon{background:#dff6e3;color:#0a5c22}
+.h6eer-status-copy strong{display:block;font-size:17px;line-height:1.35}
+.h6eer-status-copy p{margin:4px 0 0;color:#3c434a;font-size:14px;line-height:1.55}
+.h6eer-status-links{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px!important;color:#8c8f94}
+.h6eer-status-links a,.h6eer-status-links .button-link{font-weight:600;text-decoration:none}
+.h6eer-status-links a:hover,.h6eer-status-links .button-link:hover{text-decoration:underline}
+
+.h6eer-switch{display:inline-flex;align-items:center;gap:10px;cursor:pointer}
+.h6eer-switch input{position:absolute;opacity:0;pointer-events:none}
+.h6eer-switch-ui{position:relative;display:inline-block;flex:0 0 44px;width:44px;height:24px;border-radius:999px;background:#8c8f94;transition:background .18s ease}
+.h6eer-switch-ui:before{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:transform .18s ease;box-shadow:0 1px 2px rgba(0,0,0,.2)}
+.h6eer-switch input:checked + .h6eer-switch-ui{background:#2271b1}
+.h6eer-switch input:checked + .h6eer-switch-ui:before{transform:translateX(20px)}
+.h6eer-switch input:focus-visible + .h6eer-switch-ui{outline:2px solid #2271b1;outline-offset:2px}
+.h6eer-switch-text{font-weight:600;color:#1d2327}
+
+/* Tabs joined to one panel ---------------------------------------------- */
+.h6eer-tabs{display:flex;flex-wrap:wrap;gap:4px;margin:28px 0 0;padding:0 0 0 12px;position:relative;z-index:1}
+.h6eer-tab{appearance:none;min-height:44px;margin:0 0 -1px;padding:11px 20px;border:1px solid transparent;border-bottom:0;border-radius:10px 10px 0 0;background:transparent;color:#50575e;font-weight:600;font-size:14px;cursor:pointer}
+.h6eer-tab:hover{color:#1d2327;background:rgba(255,255,255,.6)}
+.h6eer-tab.is-active{background:#fff;border-color:#dcdcde;color:#1d2327}
+.h6eer-tab:focus-visible{outline:2px solid #2271b1;outline-offset:-2px}
+.h6eer-tab-panel{background:#fff;border:1px solid #dcdcde;border-radius:12px;box-shadow:0 1px 2px rgba(0,0,0,.04);margin:0 0 20px;padding:28px 32px}
+.h6eer-tab-panel[hidden]{display:none}
+.h6eer-tab-panel:focus{outline:0}
+
+.h6eer-panel-head{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;margin:0 0 20px}
+.h6eer-panel-head h2{margin:0 0 6px;font-size:17px}
+.h6eer-panel-head p{margin:0;color:#646970;line-height:1.55;max-width:720px}
+.h6eer-panel-foot{margin:18px 0 0}
+.h6eer-panel-foot .button-link{color:#646970}
+.h6eer-empty{padding:28px;text-align:center;color:#646970;border:1px dashed #c3c4c7;border-radius:10px}
+
+/* Field list ------------------------------------------------------------ */
+.h6eer-field-list{margin:0;padding:0;list-style:none;border:1px solid #e0e0e0;border-radius:10px;overflow:hidden}
+.h6eer-row{margin:0;background:#fff;border-top:1px solid #f0f0f1}
+.h6eer-row:first-child{border-top:0}
+.h6eer-row.is-editing{background:#fbfcfd;box-shadow:inset 3px 0 0 #2271b1}
+.h6eer-row.is-off .h6eer-row-text{opacity:.55}
+.h6eer-row-placeholder{height:58px;background:#f0f6fc;border-top:1px dashed #72aee6}
+.h6eer-row-main{display:grid;grid-template-columns:auto minmax(0,1fr) auto auto auto;gap:14px;align-items:center;padding:12px 16px}
+.h6eer-handle{width:14px;height:22px;cursor:grab;background:radial-gradient(circle,#a7aaad 1.5px,transparent 1.6px) 0 0/7px 6px;opacity:.8}
+.h6eer-handle:hover{opacity:1}
+.h6eer-row-text{min-width:0}
+.h6eer-field-title{display:block;font-size:14px;color:#1d2327;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.h6eer-row-sub{display:block;color:#646970;font-size:12px;margin-top:2px}
+.h6eer-tags{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}
+.h6eer-tag{display:inline-block;padding:2px 9px;border-radius:999px;background:#f0f0f1;color:#3c434a;font-size:12px;line-height:18px;white-space:nowrap}
+.h6eer-tag.is-required{background:#fcf0e3;color:#8a4b00}
+.h6eer-tag.is-info{background:#e7f1fa;color:#135e96}
+.h6eer-tag.is-muted{background:#f0f0f1;color:#646970}
+.h6eer-toggle{display:inline-flex;align-items:center;gap:8px;cursor:pointer;min-width:92px}
+.h6eer-toggle input{position:absolute;opacity:0;pointer-events:none}
+.h6eer-toggle-ui{position:relative;display:inline-block;width:34px;height:20px;border-radius:999px;background:#8c8f94;transition:background .18s ease}
+.h6eer-toggle-ui:before{content:"";position:absolute;top:3px;left:3px;width:14px;height:14px;border-radius:50%;background:#fff;transition:transform .18s ease}
+.h6eer-toggle input:checked + .h6eer-toggle-ui{background:#2271b1}
+.h6eer-toggle input:checked + .h6eer-toggle-ui:before{transform:translateX(14px)}
+.h6eer-toggle input:focus-visible + .h6eer-toggle-ui{outline:2px solid #2271b1;outline-offset:2px}
+.h6eer-toggle-text{font-size:13px;color:#3c434a}
+
+/* Editor ---------------------------------------------------------------- */
+.h6eer-editor{padding:4px 20px 18px 44px}
+.h6eer-editor[hidden]{display:none}
+.h6eer-basics,.h6eer-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 18px}
+.h6eer-basics{padding:6px 0 16px}
+.h6eer-control{display:flex;flex-direction:column;gap:6px;min-width:0}
+.h6eer-control--wide{grid-column:1/-1}
+.h6eer-control--narrow{max-width:420px}
+.h6eer-control-label,.h6eer-sub{font-weight:600;color:#1d2327;font-size:13px}
+.h6eer-sub{margin:16px 0 8px}
+.h6eer-sub:first-child{margin-top:0}
+/* Section headings are h3s here (paragraphs in the other H6 plugins): match a paragraph's line height. */
+h3.h6eer-sub{line-height:1.5}
+.h6eer-control input[type=text],.h6eer-control input[type=number],.h6eer-control select{width:100%;max-width:100%}
+.h6eer-control .description{font-size:12px}
+.h6eer-check{display:inline-flex;align-items:center;gap:8px;margin:0 18px 6px 0}
+.h6eer-check-list{display:flex;flex-wrap:wrap}
+
+/* Collapsible sections */
+.h6eer-more{border-top:1px solid #f0f0f1}
+.h6eer-more > summary{display:flex;align-items:center;gap:12px;padding:12px 0;cursor:pointer;list-style:none}
+.h6eer-more > summary::-webkit-details-marker{display:none}
+.h6eer-more > summary:before{content:"";width:7px;height:7px;border-right:1.5px solid #646970;border-bottom:1.5px solid #646970;transform:rotate(-45deg);transition:transform .15s ease;margin-right:2px}
+.h6eer-more[open] > summary:before{transform:rotate(45deg)}
+.h6eer-more-title{font-weight:600;color:#1d2327}
+.h6eer-more-summary{margin-left:auto;color:#646970;font-size:13px;text-align:right}
+.h6eer-more-body{padding:4px 0 18px 19px}
+.h6eer-more-body > .description{margin:0 0 12px}
+.h6eer-more summary:focus-visible{outline:2px solid #2271b1;outline-offset:2px}
+
+/* Editor footer */
+.h6eer-editor-footer{display:flex;align-items:center;gap:16px;padding-top:16px;border-top:1px solid #f0f0f1}
+.h6eer-editor-footer .button-link-delete{margin-left:auto}
+
+/* Save bar */
+.h6eer-save-bar{position:sticky;bottom:0;z-index:5;display:flex;align-items:center;gap:14px;margin:0 0 20px;padding:14px 20px;background:rgba(255,255,255,.96);border:1px solid #dcdcde;border-radius:12px;box-shadow:0 -2px 8px rgba(0,0,0,.04)}
+.h6eer-unsaved{color:#8a4b00;font-weight:600}
+.h6eer-unsaved[hidden]{display:none}
+/* Try it out */
+.h6eer-tester .h6eer-grid{margin-bottom:16px}
+.h6eer-tester select{width:100%}
+.h6eer-test-results{margin-top:24px;padding-top:20px;border-top:1px solid #f0f0f1}
+.h6eer-test-results h3{margin-top:0}
+/* Enhanced selects sit at full width inside the grids. */
+.h6eer-wrap .select2-container{min-width:0!important}
+
+/* Customer addresses ------------------------------------------------------ */
+.h6eer-row[hidden]{display:none}
+/* Lined up with the middle of the label box, so a long help line below it moves nothing. */
+.h6eer-row-main--address{grid-template-columns:auto minmax(0,1fr) auto;align-items:start}
+.h6eer-row-main--address .h6eer-row-number{margin:30px 0 0}
+.h6eer-row-main--address .h6eer-toggle{margin-top:34px}
+.h6eer-row-main--email{grid-template-columns:minmax(0,1fr) auto auto}
+.h6eer-row-number{display:flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:#f0f0f1;color:#3c434a;font-weight:600}
+.h6eer-row-note{margin:0;padding:0 16px 12px 58px;color:#135e96}
+.h6eer-checks-stack{display:flex;flex-direction:column;gap:12px;margin:0 0 8px}
+.h6eer-check--block{align-items:flex-start;margin:0}
+.h6eer-check--block input[type=checkbox]{margin-top:2px}
+.h6eer-check--block .description{display:block;font-weight:400;margin-top:2px}
+.h6eer-wrap textarea{width:100%;max-width:100%}
+.h6eer-more{margin-top:20px}
+.h6eer-more code{font-size:12px}
+fieldset.h6eer-control{margin:0 0 16px}
+.h6eer-check-list{margin:6px 0 4px}
+
+/* Orders and editing ------------------------------------------------------- */
+.h6eer-row-main--setting{grid-template-columns:minmax(0,1fr) auto}
+.h6eer-row-main--setting .h6eer-field-title{white-space:normal}
+.h6eer-row-body{display:flex;flex-direction:column;gap:16px;padding:4px 16px 18px 16px;margin:0 16px 0;border-top:1px dashed #e0e0e0;padding-top:16px}
+.h6eer-row-body[hidden]{display:none}
+.h6eer-row-body fieldset.h6eer-control{margin:0}
+.h6eer-status-grid{display:grid;grid-template-columns:repeat(4,max-content);gap:8px 28px;margin:4px 0 0}
+.h6eer-status-grid .h6eer-check{margin:0}
+.h6eer-status-summary{margin:4px 0 0;color:#646970;font-size:12px}
+.h6eer-status-summary.is-warning{color:#8a4b00;font-weight:600}
+.h6eer-sub--spaced{margin-top:28px}
+.h6eer-more--spaced{margin-top:24px}
+.h6eer-control--narrow select{max-width:220px}
+.h6eer-toggle--required{min-width:150px}
+
+/* Staff routing ------------------------------------------------------------ */
+.h6eer-email-rules{padding:16px 0;border-top:1px solid #f0f0f1}
+.h6eer-email-rules:first-of-type{border-top:0;padding-top:0}
+.h6eer-subhead{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:0 0 12px}
+.h6eer-subhead h3{margin:0 0 2px;font-size:14px}
+.h6eer-rule-list[hidden]{display:none}
+.h6eer-rule .h6eer-row-main{grid-template-columns:auto minmax(0,1fr) auto auto}
+.h6eer-rule .h6eer-field-title{white-space:normal}
+
+/* Try it out ---------------------------------------------------------------- */
+.h6eer-test-results tr.is-off td{color:#8c8f94}
+.h6eer-why{margin:0}
+.h6eer-why li{margin:0 0 4px}
+.h6eer-inline-form{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.h6eer-email-note{margin:16px 0}
+
+@media (max-width:960px){
+  .h6eer-row-main{grid-template-columns:auto minmax(0,1fr) auto}
+  .h6eer-tags{grid-column:2/-1;justify-content:flex-start}
+  .h6eer-editor{padding-left:20px}
+  .h6eer-basics,.h6eer-grid{grid-template-columns:1fr}
+  .h6eer-tab-panel{padding:22px 18px}
+  .h6eer-panel-head,.h6eer-subhead{flex-direction:column;align-items:flex-start}
+  .h6eer-status-card{grid-template-columns:auto minmax(0,1fr)}
+  .h6eer-status-toggle{grid-column:1/-1}
+  .h6eer-row-main--address,.h6eer-row-main--email{grid-template-columns:auto minmax(0,1fr)}
+  .h6eer-row-main--address .h6eer-toggle{grid-column:2;margin-top:0}
+  .h6eer-row-note{padding-left:16px}
+  .h6eer-status-grid{grid-template-columns:repeat(2,max-content)}
+}

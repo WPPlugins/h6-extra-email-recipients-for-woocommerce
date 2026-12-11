@@ -1,0 +1,853 @@
+# Copyright (C) 2026 Hut Six Digital
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: H6 Extra Email Recipients for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/h6-extra-email-recipients-for-woocommerce\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-02T17:26:22+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: h6-extra-email-recipients-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: h6-extra-email-recipients-for-woocommerce.php
+msgid "H6 Extra Email Recipients for WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: h6-extra-email-recipients-for-woocommerce.php
+msgid "Let customers add extra email addresses to their orders, choose which emails go to them, send each team only the orders that matter to them, and change the addresses after the order."
+msgstr ""
+
+#. Author of the plugin
+#: h6-extra-email-recipients-for-woocommerce.php
+msgid "Hut Six Digital"
+msgstr ""
+
+#. Author URI of the plugin
+#: h6-extra-email-recipients-for-woocommerce.php
+msgid "https://hutsixdigital.co.uk/plugins"
+msgstr ""
+
+#: h6-extra-email-recipients-for-woocommerce.php:28
+#: h6-extra-email-recipients-for-woocommerce.php:63
+msgid "H6 Extra Email Recipients for WooCommerce requires WooCommerce to be active."
+msgstr ""
+
+#: h6-extra-email-recipients-for-woocommerce.php:89
+msgid "Settings"
+msgstr ""
+
+#: includes/class-h6eer-addresses.php:160
+msgid "This is not a single email address. Put one address in each box."
+msgstr ""
+
+#: includes/class-h6eer-addresses.php:168
+msgid "This is not a valid email address."
+msgstr ""
+
+#. translators: 1: field label, 2: what is wrong.
+#: includes/class-h6eer-addresses.php:195
+#, php-format
+msgid "%1$s: %2$s"
+msgstr ""
+
+#. translators: %s: field label.
+#: includes/class-h6eer-addresses.php:205
+#, php-format
+msgid "%s repeats an address that is already given, so it was not added twice."
+msgstr ""
+
+#: includes/class-h6eer-addresses.php:244
+msgid "none"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:25
+#: includes/class-h6eer-admin.php:26
+#: includes/class-h6eer-admin.php:155
+msgid "H6 Extra Email Recipients"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:55
+msgid "Remove this rule? Nothing changes until you save."
+msgstr ""
+
+#: includes/class-h6eer-admin.php:56
+msgid "You have unsaved changes."
+msgstr ""
+
+#. translators: 1: first address, 2: number of other addresses.
+#: includes/class-h6eer-admin.php:57
+#: includes/class-h6eer-admin.php:454
+msgid "New rule"
+msgstr ""
+
+#. translators: %s: list of categories and products.
+#: includes/class-h6eer-admin.php:58
+#: includes/class-h6eer-rules.php:150
+msgid "Every order"
+msgstr ""
+
+#. translators: %s: list of categories and products.
+#: includes/class-h6eer-admin.php:60
+#: includes/class-h6eer-rules.php:150
+#, php-format
+msgid "When the order has: %s"
+msgstr ""
+
+#. translators: 1: first address, 2: number of other addresses.
+#: includes/class-h6eer-admin.php:62
+#: includes/class-h6eer-admin.php:454
+#, php-format
+msgid "%1$s and %2$d more"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:63
+msgid "Nobody yet"
+msgstr ""
+
+#. translators: %s: list of order statuses, such as "Pending payment, Processing, On hold".
+#: includes/class-h6eer-admin.php:65
+#: includes/class-h6eer-admin.php:586
+#, php-format
+msgid "Customers can change them while an order is %s. After that they can see them but not change them."
+msgstr ""
+
+#: includes/class-h6eer-admin.php:66
+#: includes/class-h6eer-admin.php:583
+msgid "No statuses are ticked, so customers see the addresses but can never change them."
+msgstr ""
+
+#: includes/class-h6eer-admin.php:85
+msgid "Extra email recipients are switched off"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:86
+msgid "Emails go only to their usual recipients and no extra boxes are shown. Everything you set up here is kept and comes back when you switch it on."
+msgstr ""
+
+#. translators: %d: number of extra addresses.
+#: includes/class-h6eer-admin.php:96
+#, php-format
+msgid "Customers can add %d extra address"
+msgid_plural "Customers can add %d extra addresses"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of emails.
+#: includes/class-h6eer-admin.php:100
+#, php-format
+msgid "%d customer email also goes to them."
+msgid_plural "%d customer emails also go to them."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-h6eer-admin.php:101
+msgid "No customer emails go to them yet."
+msgstr ""
+
+#. translators: %d: number of rules.
+#: includes/class-h6eer-admin.php:104
+#, php-format
+msgid "%d staff routing rule."
+msgid_plural "%d staff routing rules."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-h6eer-admin.php:105
+msgid "No staff routing rules."
+msgstr ""
+
+#: includes/class-h6eer-admin.php:119
+#: includes/class-h6eer-admin.php:234
+msgid "Customer addresses"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:120
+#: includes/class-h6eer-admin.php:349
+msgid "Emails"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:121
+#: includes/class-h6eer-admin.php:402
+msgid "Staff routing"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:122
+#: includes/class-h6eer-admin.php:513
+msgid "Orders and editing"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:123
+#: includes/class-h6eer-tester.php:193
+msgid "Try it out"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:129
+msgid "Extra email recipients settings"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:162
+msgid "Your changes are saved."
+msgstr ""
+
+#: includes/class-h6eer-admin.php:168
+msgid "Your checkout page uses the newer block checkout. The extra boxes are only added to the classic checkout, so customers will not see them at checkout yet. To show them, edit your Checkout page and switch it to the classic checkout. Emails, My Account and editing after the order work either way."
+msgstr ""
+
+#: includes/class-h6eer-admin.php:181
+msgid "See who gets each email"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:183
+msgid "WooCommerce email settings"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:191
+#: includes/class-h6eer-orders-list.php:30
+#: includes/class-h6eer-orders-list.php:34
+msgid "Extra recipients"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:219
+msgid "Save changes"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:220
+msgid "You have unsaved changes"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:235
+msgid "Let customers add other people, such as a colleague or their accounts team, who also get the emails about their orders."
+msgstr ""
+
+#: includes/class-h6eer-admin.php:246
+msgid "How many extra addresses"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:252
+msgid "Not counting the customer’s own email address."
+msgstr ""
+
+#: includes/class-h6eer-admin.php:256
+msgid "The boxes"
+msgstr ""
+
+#. translators: %d: which extra address, such as 1.
+#: includes/class-h6eer-admin.php:264
+#, php-format
+msgid "Label for extra address %d"
+msgstr ""
+
+#. translators: %s: the name the address is saved under.
+#: includes/class-h6eer-admin.php:267
+#, php-format
+msgid "For example “Accounts team email”. Saved on orders as %s."
+msgstr ""
+
+#. translators: %d: which extra address, such as 1.
+#: includes/class-h6eer-admin.php:273
+#, php-format
+msgid "Customers must fill in extra address %d"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:275
+msgid "Must be filled in"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:275
+msgid "Optional"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:279
+msgid "Your checkout fields plugin already provides this box at checkout, so its label and position are set there. This plugin still saves, remembers and emails it."
+msgstr ""
+
+#: includes/class-h6eer-admin.php:285
+msgid "Where they are shown"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:288
+#: includes/class-h6eer-admin.php:548
+msgid "Shown"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:289
+#: includes/class-h6eer-admin.php:548
+msgid "Hidden"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:290
+msgid "At checkout"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:290
+msgid "Under the email address in the billing details. Classic checkout only."
+msgstr ""
+
+#: includes/class-h6eer-admin.php:292
+msgid "In My Account > Account details"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:292
+msgid "Customers change the addresses used for their next orders."
+msgstr ""
+
+#: includes/class-h6eer-admin.php:294
+msgid "When viewing an order in My Account"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:294
+msgid "Shows who else is told about the order. Who can change them there is set on the Orders and editing tab."
+msgstr ""
+
+#: includes/class-h6eer-admin.php:296
+msgid "On the customer’s profile in wp-admin"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:296
+msgid "In the “Customer billing address” section, so staff can change them."
+msgstr ""
+
+#: includes/class-h6eer-admin.php:301
+msgid "Remembering"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:304
+#: includes/class-h6eer-admin.php:550
+msgid "On"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:305
+#: includes/class-h6eer-admin.php:550
+msgid "Off"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:306
+msgid "Remember for next time"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:306
+msgid "Saves the addresses a logged-in customer enters at checkout on their account."
+msgstr ""
+
+#: includes/class-h6eer-admin.php:308
+msgid "Fill in saved addresses at checkout"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:308
+msgid "Returning customers see the addresses they used last time already in the boxes. Switch off to always start with empty boxes."
+msgstr ""
+
+#: includes/class-h6eer-admin.php:314
+msgid "Where the addresses are saved"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:316
+msgid "Only change these when moving from another plugin or when told to. Exports and other plugins read the addresses by these names."
+msgstr ""
+
+#: includes/class-h6eer-admin.php:319
+msgid "Saved under"
+msgstr ""
+
+#. translators: 1: example name for the first extra address, 2: for the second.
+#: includes/class-h6eer-admin.php:322
+#, php-format
+msgid "The first extra address is saved as %1$s, the second as %2$s and so on."
+msgstr ""
+
+#: includes/class-h6eer-admin.php:325
+msgid "Other names for this answer"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:327
+msgid "Older names to read when an order has nothing under the current one, one per line. Added for you when you change “Saved under”, so past orders keep their addresses. Nothing is ever renamed or deleted."
+msgstr ""
+
+#: includes/class-h6eer-admin.php:350
+msgid "Choose which customer emails also go to the extra addresses. Emails added by other plugins are listed too."
+msgstr ""
+
+#: includes/class-h6eer-admin.php:368
+msgid "Account security email: only ever goes to the account holder."
+msgstr ""
+
+#: includes/class-h6eer-admin.php:377
+msgid "Switched off in WooCommerce"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:385
+msgid "Also to extra addresses"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:385
+#: includes/class-h6eer-admin.php:388
+msgid "Customer only"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:394
+msgid "Staff emails such as “New order” are set on the Staff routing tab."
+msgstr ""
+
+#: includes/class-h6eer-admin.php:403
+msgid "Send staff emails to extra people, such as each warehouse for the orders it handles. A rule with no products or categories applies to every order."
+msgstr ""
+
+#. translators: %d: number of rules.
+#: includes/class-h6eer-admin.php:414
+#, php-format
+msgid "%d rule"
+msgid_plural "%d rules"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of rules.
+#: includes/class-h6eer-admin.php:414
+msgid "No rules: goes to its usual recipients only"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:416
+msgid "Add a rule"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:460
+msgid "Drag to move"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:467
+msgid "Always"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:470
+msgid "Edit"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:476
+msgid "Also send to"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:477
+msgid "warehouse@example.com, manager@example.com"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:478
+msgid "One or more email addresses, separated by commas."
+msgstr ""
+
+#: includes/class-h6eer-admin.php:481
+msgid "When the order has a product in"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:482
+msgid "Any category"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:487
+msgid "Includes the categories inside them."
+msgstr ""
+
+#: includes/class-h6eer-admin.php:490
+msgid "Or one of these products"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:491
+msgid "Search for a product…"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:497
+msgid "A product includes all its variations."
+msgstr ""
+
+#: includes/class-h6eer-admin.php:501
+msgid "Close"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:502
+msgid "Remove this rule"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:514
+msgid "Who can change the extra addresses after an order is placed. Every change is noted on the order, and counts for every email sent after it."
+msgstr ""
+
+#: includes/class-h6eer-admin.php:522
+msgid "Who can change them"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:524
+msgid "Customers, in My Account"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:524
+msgid "Logged-in customers change them when viewing one of their own orders."
+msgstr ""
+
+#: includes/class-h6eer-admin.php:524
+#: includes/class-h6eer-admin.php:542
+msgid "Allowed"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:524
+#: includes/class-h6eer-admin.php:542
+msgid "Not allowed"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:527
+msgid "While the order is…"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:539
+msgid "Tick “Also use these for my next orders” to start with"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:539
+msgid "When ticked, a change on an order is also saved on the customer’s account. Customers can untick it."
+msgstr ""
+
+#: includes/class-h6eer-admin.php:542
+msgid "Staff, on the order screen"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:542
+msgid "Under the billing address, saved with the order’s Update button. “Load billing address” fills them in from the customer’s account."
+msgstr ""
+
+#: includes/class-h6eer-admin.php:546
+msgid "Orders list"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:548
+msgid "“Extra recipients” column"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:548
+msgid "Shows each order’s extra addresses in WooCommerce > Orders."
+msgstr ""
+
+#: includes/class-h6eer-admin.php:550
+msgid "Search by extra address"
+msgstr ""
+
+#: includes/class-h6eer-admin.php:550
+msgid "Searching the orders list also finds orders by their extra addresses."
+msgstr ""
+
+#: includes/class-h6eer-customer.php:224
+msgid "Who else is told about your orders"
+msgstr ""
+
+#: includes/class-h6eer-customer.php:225
+msgid "Used for your next orders. To change an order you have already placed, open it from your orders list."
+msgstr ""
+
+#. translators: %s: field label.
+#: includes/class-h6eer-customer.php:275
+#: includes/class-h6eer-order-edit.php:221
+#, php-format
+msgid "%s is a required field."
+msgstr ""
+
+#: includes/class-h6eer-customer.php:311
+msgid "Also told about this customer’s orders, for the emails chosen under WooCommerce > H6 Extra Email Recipients."
+msgstr ""
+
+#: includes/class-h6eer-customer.php:345
+msgid "The extra email addresses were not changed."
+msgstr ""
+
+#: includes/class-h6eer-emails.php:86
+msgid "Already set by WooCommerce or another plugin"
+msgstr ""
+
+#. translators: %s: the field label for the extra address.
+#: includes/class-h6eer-emails.php:104
+#, php-format
+msgid "Customer’s extra address (%s)"
+msgstr ""
+
+#: includes/class-h6eer-emails.php:105
+msgid "Customer’s extra address"
+msgstr ""
+
+#. translators: 1: rule number, 2: why it applies, such as "Blue shirt is in North".
+#: includes/class-h6eer-emails.php:123
+#, php-format
+msgid "Staff rule %1$d: %2$s"
+msgstr ""
+
+#: includes/class-h6eer-emails.php:200
+msgid "Low stock"
+msgstr ""
+
+#: includes/class-h6eer-emails.php:201
+msgid "Out of stock"
+msgstr ""
+
+#: includes/class-h6eer-emails.php:202
+msgid "Backorder"
+msgstr ""
+
+#: includes/class-h6eer-emails.php:242
+msgid "This email also goes to the customer’s extra email addresses."
+msgstr ""
+
+#: includes/class-h6eer-emails.php:244
+msgid "This email does not go to the customer’s extra email addresses."
+msgstr ""
+
+#. translators: %d: number of rules.
+#: includes/class-h6eer-emails.php:251
+#, php-format
+msgid "%d staff routing rule adds people to this email."
+msgid_plural "%d staff routing rules add people to this email."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-h6eer-emails.php:252
+msgid "No staff routing rules add people to this email."
+msgstr ""
+
+#: includes/class-h6eer-emails.php:256
+msgid "Change this in H6 Extra Email Recipients"
+msgstr ""
+
+#: includes/class-h6eer-order-edit.php:72
+msgid "the customer"
+msgstr ""
+
+#: includes/class-h6eer-order-edit.php:75
+msgid "staff"
+msgstr ""
+
+#: includes/class-h6eer-order-edit.php:77
+msgid "the system"
+msgstr ""
+
+#. translators: 1: old addresses, 2: new addresses, 3: who changed them.
+#: includes/class-h6eer-order-edit.php:82
+#, php-format
+msgid "Extra recipients changed from %1$s to %2$s by %3$s."
+msgstr ""
+
+#: includes/class-h6eer-order-edit.php:116
+msgid "Who else is told about this order"
+msgstr ""
+
+#: includes/class-h6eer-order-edit.php:124
+msgid "This order can no longer be changed."
+msgstr ""
+
+#: includes/class-h6eer-order-edit.php:127
+msgid "These addresses get a copy of the emails about this order. Changes count for every email sent from now on."
+msgstr ""
+
+#: includes/class-h6eer-order-edit.php:127
+msgid "Add an address to send a copy of the emails about this order to someone else."
+msgstr ""
+
+#. translators: %s: an email address.
+#: includes/class-h6eer-order-edit.php:136
+#, php-format
+msgid "Remove %s"
+msgstr ""
+
+#. translators: %s: an email address.
+#: includes/class-h6eer-order-edit.php:136
+msgid "Remove"
+msgstr ""
+
+#: includes/class-h6eer-order-edit.php:145
+msgid "Also use these for my next orders"
+msgstr ""
+
+#: includes/class-h6eer-order-edit.php:150
+msgid "Save"
+msgstr ""
+
+#: includes/class-h6eer-order-edit.php:163
+msgid "This page was open too long. Please try again."
+msgstr ""
+
+#: includes/class-h6eer-order-edit.php:196
+msgid "You cannot change this order."
+msgstr ""
+
+#: includes/class-h6eer-order-edit.php:226
+msgid "Nothing was changed."
+msgstr ""
+
+#: includes/class-h6eer-order-edit.php:235
+msgid "Saved. Emails about this order now go to these addresses."
+msgstr ""
+
+#: includes/class-h6eer-order-edit.php:235
+msgid "Nothing needed changing."
+msgstr ""
+
+#: includes/class-h6eer-order-edit.php:251
+msgid "Extra email recipients"
+msgstr ""
+
+#: includes/class-h6eer-order-edit.php:262
+msgid "Saved when you update the order. Counts for every email sent from now on."
+msgstr ""
+
+#: includes/class-h6eer-order-edit.php:299
+msgid "The extra email recipients were not changed."
+msgstr ""
+
+#: includes/class-h6eer-rules.php:83
+msgid "always applies"
+msgstr ""
+
+#. translators: %s: product name.
+#: includes/class-h6eer-rules.php:92
+#, php-format
+msgid "the order has %s"
+msgstr ""
+
+#. translators: 1: product name, 2: category name.
+#: includes/class-h6eer-rules.php:100
+#, php-format
+msgid "%1$s is in %2$s"
+msgstr ""
+
+#: includes/class-h6eer-settings.php:114
+msgid "Also send order emails to"
+msgstr ""
+
+#. translators: %d: which extra email address this is, such as 2.
+#: includes/class-h6eer-settings.php:117
+#, php-format
+msgid "Also send order emails to (address %d)"
+msgstr ""
+
+#: includes/class-h6eer-settings.php:145
+msgid "Nothing was saved. Fix the problem above and save again."
+msgstr ""
+
+#. translators: 1: rule number, 2: email name.
+#: includes/class-h6eer-settings.php:260
+#, php-format
+msgid "Rule %1$d for “%2$s” has something that is not an email address. Separate addresses with commas."
+msgstr ""
+
+#. translators: 1: rule number, 2: email name.
+#: includes/class-h6eer-settings.php:276
+#, php-format
+msgid "Rule %1$d for “%2$s” has products or categories but nobody to tell. Add an email address or remove the rule."
+msgstr ""
+
+#: includes/class-h6eer-settings.php:312
+msgid "Choose a name to save the addresses under, such as _h6eer_email_."
+msgstr ""
+
+#: includes/class-h6eer-settings.php:316
+msgid "The name the addresses are saved under can only use lower-case letters, numbers and underscores, up to 40 characters."
+msgstr ""
+
+#: includes/class-h6eer-settings.php:320
+msgid "The addresses cannot be saved under a name starting with billing_ or shipping_, because WooCommerce uses those."
+msgstr ""
+
+#: includes/class-h6eer-tester.php:57
+msgid "Added by another plugin"
+msgstr ""
+
+#: includes/class-h6eer-tester.php:162
+msgid "You do not have permission to do this."
+msgstr ""
+
+#: includes/class-h6eer-tester.php:194
+msgid "Choose an order to see exactly who each email would go to, and why. Nothing is sent."
+msgstr ""
+
+#: includes/class-h6eer-tester.php:202
+msgid "A recent order"
+msgstr ""
+
+#: includes/class-h6eer-tester.php:204
+msgid "Choose…"
+msgstr ""
+
+#. translators: 1: order number, 2: customer name, 3: number of extra addresses.
+#: includes/class-h6eer-tester.php:211
+#, php-format
+msgid "#%1$s – %2$s (%3$d extra)"
+msgstr ""
+
+#: includes/class-h6eer-tester.php:222
+msgid "Or type an order number"
+msgstr ""
+
+#: includes/class-h6eer-tester.php:223
+msgid "e.g. 1234"
+msgstr ""
+
+#: includes/class-h6eer-tester.php:226
+msgid "Show who gets each email"
+msgstr ""
+
+#: includes/class-h6eer-tester.php:230
+msgid "No order with that number was found."
+msgstr ""
+
+#. translators: %s: order number.
+#: includes/class-h6eer-tester.php:234
+#, php-format
+msgid "Order #%s"
+msgstr ""
+
+#: includes/class-h6eer-tester.php:236
+msgid "Email"
+msgstr ""
+
+#: includes/class-h6eer-tester.php:236
+msgid "Goes to"
+msgstr ""
+
+#: includes/class-h6eer-tester.php:236
+msgid "Why"
+msgstr ""
+
+#: includes/class-h6eer-tester.php:242
+msgid "Customer email"
+msgstr ""
+
+#: includes/class-h6eer-tester.php:242
+msgid "Staff email"
+msgstr ""
+
+#: includes/class-h6eer-tester.php:242
+msgid "switched off in WooCommerce"
+msgstr ""
+
+#: includes/class-h6eer-tester.php:244
+msgid "nobody"
+msgstr ""
+
+#: includes/class-h6eer-tester.php:260
+msgid "Check many orders at once"
+msgstr ""
+
+#: includes/class-h6eer-tester.php:261
+msgid "Download who every email would go to for your latest orders, as a spreadsheet. Download it before and after a change to your settings or plugins and compare the two."
+msgstr ""
+
+#: includes/class-h6eer-tester.php:265
+msgid "Latest"
+msgstr ""
+
+#: includes/class-h6eer-tester.php:265
+msgid "orders"
+msgstr ""
+
+#: includes/class-h6eer-tester.php:266
+msgid "Download CSV"
+msgstr ""
